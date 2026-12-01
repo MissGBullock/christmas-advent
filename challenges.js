@@ -8,10 +8,28 @@ window.challenges = {
     link: "https://youtu.be/LGy936i36DU?feature=shared",
     linkText: "Click here to do the Gingerbread Cookie Dance!"
   },
+  3: {
+    image: "day3.jpg"
+  },
   4: {
     image: "day4.png"
   },
   5: {
     image: "day5.PNG"
+  },
+  7: {
+    youtube: "SO4i9wKOHoY"
+  },
+  12: {
+    image: "day12.png"
+  },
+  14: {
+    text: `A special Advent mission from Mrs Sterio! ⭐
+
+Your mission is to create and decorate a beautiful star to remind you that Jesus is the Light of the World.
+
+Just as the star guided the Wise Men to Jesus, let your star remind you to follow Him and share His light through acts of love, kindness and generosity.
+
+Be creative and let your star shine brightly this Advent!`
   }
 };
