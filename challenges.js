@@ -17,8 +17,14 @@ window.challenges = {
   5: {
     image: "day5.PNG"
   },
+  6: {
+    file: "day6.MP4"
+  },
   7: {
     youtube: "SO4i9wKOHoY"
+  },
+  10: {
+    image: "day10.JPG"
   },
   12: {
     image: "day12.png"
@@ -31,5 +37,8 @@ Your mission is to create and decorate a beautiful star to remind you that Jesus
 Just as the star guided the Wise Men to Jesus, let your star remind you to follow Him and share His light through acts of love, kindness and generosity.
 
 Be creative and let your star shine brightly this Advent!`
+  },
+  15: {
+    image: "day15.JPG"
   }
 };
