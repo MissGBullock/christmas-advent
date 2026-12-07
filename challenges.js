@@ -23,6 +23,15 @@ window.challenges = {
   7: {
     youtube: "SO4i9wKOHoY"
   },
+  8: {
+    text: `Mr McGuckin's Challenge
+
+Advent is a time for preparing ourselves for the coming of Jesus.
+
+This means preparing not only on the outside, but on the inside too, by filling our hearts with love and kindness.
+
+Today's challenge is to give three different people a compliment. Your kind words could make someone's day a little brighter!`
+  },
   10: {
     image: "day10.JPG"
   },
