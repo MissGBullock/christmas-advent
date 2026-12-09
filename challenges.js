@@ -32,6 +32,10 @@ This means preparing not only on the outside, but on the inside too, by filling 
 
 Today's challenge is to give three different people a compliment. Your kind words could make someone's day a little brighter!`
   },
+  9: {
+    image: "day9.jpg",
+    text: "Miss Thomas' challenge"
+  },
   10: {
     image: "day10.JPG"
   },
