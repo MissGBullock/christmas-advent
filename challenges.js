@@ -39,6 +39,9 @@ Today's challenge is to give three different people a compliment. Your kind word
   10: {
     image: "day10.JPG"
   },
+  11: {
+    youtube: "CqKQWy8HYt0"
+  },
   12: {
     image: "day12.png"
   },
