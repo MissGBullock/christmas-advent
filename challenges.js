@@ -1,3 +1,4 @@
+
 window.challenges = {
   1: {
     file: "day1.MP4"
@@ -44,6 +45,12 @@ Today's challenge is to give three different people a compliment. Your kind word
   },
   12: {
     image: "day12.png"
+  },
+  13: {
+    youtube: "7o2rXQ2sDRo",
+    text: `Happy St Lucia’s Day! 🕯️
+
+Today we celebrate the feast of St Lucia, whose name means ‘light’. Watch this video to discover how St Lucia’s Day is celebrated around the world.`
   },
   14: {
     text: `A special Advent mission from Mrs Sterio! ⭐
