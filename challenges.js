@@ -1,4 +1,3 @@
-
 window.challenges = {
   1: {
     file: "day1.MP4"
@@ -29,9 +28,7 @@ window.challenges = {
 
 Advent is a time for preparing ourselves for the coming of Jesus.
 
-This means preparing not only on the outside, but on the inside too, by filling our hearts with love and kindness.
-
-Today's challenge is to give three different people a compliment. Your kind words could make someone's day a little brighter!`
+That means we have to prepare our inside as well as our outside. Today, I want you to prepare your inside by giving three people a compliment.`
   },
   9: {
     image: "day9.jpg",
@@ -47,21 +44,19 @@ Today's challenge is to give three different people a compliment. Your kind word
     image: "day12.png"
   },
   13: {
-    youtube: "7o2rXQ2sDRo",
-    text: `Happy St Lucia’s Day! 🕯️
-
-Today we celebrate the feast of St Lucia, whose name means ‘light’. Watch this video to discover how St Lucia’s Day is celebrated around the world.`
+    youtube: "7o2rXQ2sDRo"
   },
   14: {
     text: `A special Advent mission from Mrs Sterio! ⭐
 
-Your mission is to create and decorate a beautiful star to remind you that Jesus is the Light of the World.
+Your challenge today is to create and decorate a star.
 
-Just as the star guided the Wise Men to Jesus, let your star remind you to follow Him and share His light through acts of love, kindness and generosity.
-
-Be creative and let your star shine brightly this Advent!`
+During Advent, we remember that Jesus is the Light of the World. Let your star remind you to shine brightly and spread kindness and joy to those around you.`
   },
   15: {
     image: "day15.JPG"
+  },
+  16: {
+    youtube: "23bC_vWtnwo"
   }
 };
