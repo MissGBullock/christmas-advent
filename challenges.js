@@ -1,4 +1,3 @@
-
 window.challenges = {
   1: {
     file: "day1.MP4"
@@ -29,7 +28,9 @@ window.challenges = {
 
 Advent is a time for preparing ourselves for the coming of Jesus.
 
-That means we have to prepare our inside as well as our outside. Today, I want you to prepare your inside by giving three people a compliment.`
+This means preparing not only on the outside, but on the inside too, by filling our hearts with love and kindness.
+
+Today's challenge is to give three different people a compliment. Your kind words could make someone's day a little brighter!`
   },
   9: {
     image: "day9.jpg",
@@ -50,9 +51,11 @@ That means we have to prepare our inside as well as our outside. Today, I want y
   14: {
     text: `A special Advent mission from Mrs Sterio! ⭐
 
-Your challenge today is to create and decorate a star.
+Your mission is to create and decorate a beautiful star to remind you that Jesus is the Light of the World.
 
-During Advent, we remember that Jesus is the Light of the World. Let your star remind you to shine brightly and spread kindness and joy to those around you.`
+Just as the star guided the Wise Men to Jesus, let your star remind you to follow Him and share His light through acts of love, kindness and generosity.
+
+Be creative and let your star shine brightly this Advent!`
   },
   15: {
     image: "day15.JPG"
@@ -61,13 +64,13 @@ During Advent, we remember that Jesus is the Light of the World. Let your star r
     youtube: "23bC_vWtnwo"
   },
   17: {
-    text: `A Little Christmas Kindness 🎄
+    text: `A Little Christmas Kindness 💌
 
-Christmas is a time for spreading love and kindness.
+Christmas is a time to spread love and joy to those around us.
 
-Today's Advent challenge is to do something kind for someone without being asked. It could be helping at home, tidying something away or doing something to make someone smile.
+Your mission today is to make a Christmas card or write a special message for someone who might need a little extra happiness.
 
-Remember, even the smallest acts of kindness can make a big difference!`
+It could be a neighbour, a friend or someone in your family. Remember, even the smallest act of kindness can make a big difference!`
   },
   18: {
     youtube: "-e1tMLEBXHQ",
@@ -79,5 +82,49 @@ Remember, even the smallest acts of kindness can make a big difference!`
   },
   20: {
     file: "day20.MP4"
+  },
+  21: {
+    text: `The Great Christmas Scavenger Hunt 🎄
+
+Can you become a Christmas detective?
+
+Your challenge is to find:
+
+• Something red
+• Something sparkly
+• Something shaped like a star
+• Something that makes you feel cosy
+• Something that reminds you of Christmas
+• Something that makes you smile
+
+Can you find them all?`
+  },
+  22: {
+    text: `The Snowman Challenge ⛄
+
+Can you build a snowman without any snow?
+
+Use things you can find around your home, such as paper, Lego, socks, cotton wool or recycled materials, to create your very own snowman.
+
+Give your snowman a name and see how creative you can be!`
+  },
+  23: {
+    text: `The Gift of Time ❤️
+
+At Christmas, we often think about the presents we give and receive. But one of the most precious gifts we can give someone is our time.
+
+Today's challenge is to spend some special time with someone you love. Play a game, read a story together, go for a walk or help them with a job.
+
+You don't need to spend any money to give a wonderful gift.`
+  },
+  24: {
+    youtube: "Aw8ROmGux7Q",
+    text: `It's Christmas Eve! The wait is almost over.
+
+Put on your cosiest pyjamas, snuggle up with someone you love and enjoy a special Christmas Eve bedtime story: The Night Before Christmas.
+
+As we get ready for Christmas Day, let's remember the greatest gift of all – the birth of Jesus.
+
+Merry Christmas from everyone at STMP! 🎄`
   }
 };
