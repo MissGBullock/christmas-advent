@@ -1,3 +1,4 @@
+
 window.challenges = {
   1: {
     file: "day1.MP4"
@@ -58,5 +59,25 @@ During Advent, we remember that Jesus is the Light of the World. Let your star r
   },
   16: {
     youtube: "23bC_vWtnwo"
+  },
+  17: {
+    text: `A Little Christmas Kindness 🎄
+
+Christmas is a time for spreading love and kindness.
+
+Today's Advent challenge is to do something kind for someone without being asked. It could be helping at home, tidying something away or doing something to make someone smile.
+
+Remember, even the smallest acts of kindness can make a big difference!`
+  },
+  18: {
+    youtube: "-e1tMLEBXHQ",
+    text: "Miss Baker and Reception would like to share their fantastic singing!"
+  },
+  19: {
+    youtube: "X-43AZyGLV4",
+    text: "Year 6 would like to read you a Christmas story."
+  },
+  20: {
+    file: "day20.MP4"
   }
 };
